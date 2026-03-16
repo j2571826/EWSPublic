@@ -1,0 +1,19 @@
+# Java 編譯產生的檔案
+*.class
+
+# Log 紀錄檔
+*.log
+*.lck
+
+# Oracle JDeveloper 專屬、不需要上傳的暫存與設定檔
+.data/
+classes/
+deploy/
+javadoc/
+temp/
+*.jpr.bak
+*.jws.bak
+
+# 作業系統自動產生的垃圾檔 (Windows / Mac)
+Thumbs.db
+.DS_Store
